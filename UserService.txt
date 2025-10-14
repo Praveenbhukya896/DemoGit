@@ -1,1 +1,3 @@
 loading the user data before logging!!
+
+Now processing the user information!! 
